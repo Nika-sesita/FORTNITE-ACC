@@ -1,0 +1,460 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'myfont';
+    src: url('/static/fonts/Inter-18pt-Black.woff2') format('woff2');
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body {
+    padding: 32px;
+    min-height: 100vh;
+    background: linear-gradient(rgba(11, 14, 20, 0.78), rgba(11, 14, 20, 0.62)), url('background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: 'myfont', sans-serif;
+    color: #ffffff;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    min-width: 0;
+}
+
+/* ზედა პანელი */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    opacity: 0;
+    animation: slideUp 0.65s ease forwards;
+}
+
+.back-btn {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 12px 18px;
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.25s;
+}
+
+.back-btn:hover {
+    background: rgba(30, 41, 59, 0.85);
+}
+
+.secure-badge {
+    color: #34d399;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 10px 16px;
+    border-radius: 12px;
+    background: rgba(16, 185, 129, 0.14);
+    border: 1px solid rgba(52, 211, 153, 0.35);
+    backdrop-filter: blur(12px);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ორი სვეტი */
+.grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 22px;
+    min-width: 0;
+}
+
+.card {
+    padding: 28px;
+    border-radius: 22px;
+    background: rgba(15, 23, 42, 0.58);
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    backdrop-filter: blur(14px);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 0;
+    opacity: 0;
+    animation: slideUp 0.65s ease forwards;
+}
+
+.left-box { animation-delay: 0.08s; }
+.right-box { animation-delay: 0.16s; }
+
+.tag-blue {
+    align-self: flex-start;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    color: #60a5fa;
+    background: rgba(59, 130, 246, 0.18);
+    border: 1px solid rgba(96, 165, 250, 0.35);
+}
+
+.left-box h1 {
+    font-size: 30px;
+}
+
+.right-box h2 {
+    font-size: 24px;
+}
+
+.sub {
+    font-size: 14px;
+    color: #94a3b8;
+    line-height: 1.5;
+}
+
+/* ფასის ბლოკი */
+.price-box {
+    align-self: flex-start;
+    padding: 14px 22px;
+    border-radius: 16px;
+    background: rgba(15, 23, 42, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.price-box span {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+.price-box h2 {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-top: 4px;
+}
+
+/* 3 სტატისტიკის ბარათი */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    min-width: 0;
+}
+
+.stat {
+    padding: 18px 14px;
+    border-radius: 16px;
+    background: rgba(15, 23, 42, 0.52);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+}
+
+.stat i {
+    font-size: 20px;
+    color: #60a5fa;
+}
+
+.stat:nth-child(3) i {
+    color: #facc15;
+}
+
+.stat h3 {
+    font-size: 22px;
+    color: #ffffff;
+}
+
+.stat h3.blue {
+    color: #38bdf8;
+}
+
+.stat p {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+/* სკინები და პლატფორმები */
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.box-dark {
+    padding: 16px;
+    border-radius: 16px;
+    background: rgba(15, 23, 42, 0.48);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.label {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    color: #cbd5e1;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.label .fa-star {
+    color: #facc15;
+}
+
+.tags,
+.platforms {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tags span {
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+    color: #93c5fd;
+    background: rgba(59, 130, 246, 0.14);
+    border: 1px solid rgba(96, 165, 250, 0.28);
+}
+
+.platforms span {
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+    color: #34d399;
+    background: rgba(16, 185, 129, 0.14);
+    border: 1px solid rgba(52, 211, 153, 0.28);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* მარჯვენა ფორმა */
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.field p {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    color: #cbd5e1;
+}
+
+.input-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-wrap i {
+    position: absolute;
+    left: 14px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.input-wrap input {
+    width: 100%;
+    padding: 13px 16px 13px 40px;
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+}
+
+.input-wrap input:focus {
+    border-color: #3b82f6;
+}
+
+/* გადახდის მეთოდები */
+.methods {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    min-width: 0;
+}
+
+.method {
+    cursor: pointer;
+    min-width: 0;
+}
+
+.method input {
+    display: none;
+}
+
+.method span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 13px 12px;
+    border-radius: 12px;
+    font-size: 13px;
+    color: #e2e8f0;
+    background: rgba(15, 23, 42, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    transition: 0.2s;
+}
+
+.method input:checked + span {
+    border-color: #3b82f6;
+    background: rgba(37, 99, 235, 0.22);
+    color: #ffffff;
+}
+
+/* გარანტიის ბლოკი */
+.warranty {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(52, 211, 153, 0.3);
+}
+
+.warranty i {
+    color: #34d399;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.warranty p {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #a7f3d0;
+}
+
+/* ყიდვის ღილაკი */
+.btn {
+    width: 100%;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 14px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 800;
+    font-family: inherit;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: 0 0 20px rgba(37, 99, 235, 0.45);
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+/* ფუტერი */
+.dz-footer {
+    padding: 16px 24px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    opacity: 0;
+    animation: slideUp 0.65s ease forwards;
+    animation-delay: 0.25s;
+}
+
+.dz-footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.dz-footer-brand i {
+    color: #3b82f6;
+}
+
+.dz-footer-disclaimer {
+    color: #64748b;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+/* პლანშეტი და ტელეფონი */
+@media (max-width: 960px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 14px;
+    }
+
+    .card {
+        padding: 18px;
+        border-radius: 18px;
+    }
+
+    .left-box h1 {
+        font-size: 22px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .methods {
+        grid-template-columns: 1fr;
+    }
+
+    .dz-footer {
+        border-radius: 18px;
+        padding: 14px 16px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

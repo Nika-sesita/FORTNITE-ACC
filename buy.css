@@ -4,20 +4,15 @@
     box-sizing: border-box;
 }
 
-@keyframes slideInRight {
+@keyframes slideUp {
     from {
         opacity: 0;
-        transform: translateX(48px);
+        transform: translateY(35px);
     }
     to {
         opacity: 1;
-        transform: translateX(0);
+        transform: translateY(0);
     }
-}
-
-.reveal-right {
-    opacity: 0;
-    animation: slideInRight 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 .topcard {
@@ -34,6 +29,9 @@
     background: #171d27b3;
     backdrop-filter: blur(12px);
     padding: 24px 28px;
+    opacity: 0;
+    animation: slideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation-delay: 0.05s;
 }
 
 .topcard .text p {
@@ -71,8 +69,15 @@
     color: #fde68a;
     margin: 0;
 }
-.fa-star {
+
+.topcard .stars .fa-star,
+.card .top .fa-star {
     color: #FBBF24;
+}
+
+nav .fa-star,
+.navbar-left .fa-star {
+    color: inherit;
 }
 
 .container {
@@ -98,7 +103,13 @@
     justify-content: space-between;
     gap: 14px;
     min-width: 0;
+    opacity: 0;
+    animation: slideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
+
+.card:nth-child(1) { animation-delay: 0.15s; }
+.card:nth-child(2) { animation-delay: 0.25s; }
+.card:nth-child(3) { animation-delay: 0.35s; }
 
 .top {
     display: flex;
@@ -133,7 +144,8 @@
     font-size: 12px;
 }
 
-.dz-footer {
+.dz-footer,
+.dz-footer.reveal-right {
     position: relative;
     z-index: 2;
     clear: both;
@@ -150,6 +162,9 @@
     align-items: center;
     gap: 16px;
     flex-wrap: wrap;
+    opacity: 0;
+    animation: slideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation-delay: 0.45s;
 }
 
 .dz-footer-brand {
@@ -173,7 +188,6 @@
     overflow-wrap: anywhere;
 }
 
-/* ===== პლანშეტი და ტელეფონი ===== */
 @media (max-width: 1024px) {
     .topcard,
     .container,

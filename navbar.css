@@ -25,7 +25,6 @@ body {
     font-family: 'myfont', sans-serif;
 }
 
-/* მარჯვნიდან შემოსვლის ანიმაცია */
 @keyframes slideInRight {
     from {
         opacity: 0;
@@ -34,6 +33,18 @@ body {
     to {
         opacity: 1;
         transform: translateX(0);
+    }
+}
+
+/* ნავბარის ჩამოსვლის ანიმაცია ტელეფონზე (0.6s) */
+@keyframes navSlideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
 }
 
@@ -50,7 +61,6 @@ body {
     animation-delay: 0.22s;
 }
 
-/* ნავიგაცია */
 nav {
     font-family: 'myfont', sans-serif;
     background-color: transparent;
@@ -150,10 +160,6 @@ nav {
     min-width: 0;
 }
 
-
-
-
-
 /* ფუტერი */
 .dz-footer {
     position: relative;
@@ -194,7 +200,6 @@ nav {
     font-size: 13px;
 }
 
-/* ===== მობილურზე / პლანშეტზე ===== */
 @media (max-width: 1024px) {
     nav {
         position: relative !important;
@@ -252,6 +257,7 @@ nav {
 
     .menu-toggle:checked + .navbar-left .category {
         display: flex !important;
+        animation: navSlideDown 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards !important;
     }
 
     .categorytext {
@@ -265,4 +271,3 @@ nav {
         width: 100% !important;
     }
 }
-
