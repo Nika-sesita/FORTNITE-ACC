@@ -36,7 +36,6 @@ body {
     }
 }
 
-/* ნავბარის ჩამოსვლის ანიმაცია ტელეფონზე (0.6s) */
 @keyframes navSlideDown {
     from {
         opacity: 0;
@@ -129,7 +128,9 @@ nav {
 }
 
 .category p {
-    gap: 30px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
 .category a {
@@ -140,16 +141,25 @@ nav {
 .categorytext {
     width: 280px;
     height: 46px;
-    padding-left: 12px;
+    padding-left: 14px;
     justify-content: center;
     display: flex;
     flex-direction: column;
-    border-radius: 10px;
-    transition: 0.6s;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    transition: 0.3s ease;
 }
 
-.categorytext:hover {
-    background-color: rgba(148, 163, 184, 0.2);
+.categorytext:hover,
+.categorytext:active {
+    background: linear-gradient(90deg, rgba(37, 99, 235, 0.38), rgba(124, 58, 237, 0.30));
+    border: 1px solid rgba(96, 165, 250, 0.65);
+    box-shadow: 0 0 14px rgba(59, 130, 246, 0.18);
+}
+
+.categorytext:hover i,
+.categorytext:active i {
+    color: #60a5fa;
 }
 
 .container {
@@ -160,7 +170,6 @@ nav {
     min-width: 0;
 }
 
-/* ფუტერი */
 .dz-footer {
     position: relative;
     z-index: 2;
