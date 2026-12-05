@@ -81,30 +81,108 @@
 
     <div class="container">
         <div class="card">
-            <div class="badge">
-                <p><i class="fa-solid fa-headset"></i> 24/7 SUPPORT DESK</p>
+            <div class="top-bar">
+                <div class="badge">
+                    <p><i class="fa-solid fa-headset"></i> 24/7 SUPPORT DESK</p>
+                </div>
+                <div class="status-pill">
+                    <span class="status-dot"></span>
+                    <span>All Systems Operational • Avg. Reply 3m</span>
+                </div>
             </div>
 
             <div class="title">
-                <h1>Contact Support</h1>
-                <p>Need help with an order, email access, or account listing? Send us a ticket and we will respond within minutes.</p>
+                <h1>How can we help you?</h1>
+                <p>Get instant solutions for order delivery, full email access, 14-day warranty replacements, or open a direct support ticket below.</p>
             </div>
 
             <div class="info-row">
+                <a href="#ticket-form" class="info-box info-link">
+                    <i class="fa-solid fa-bolt"></i>
+                    <div>
+                        <h4>Instant Delivery &amp; Login</h4>
+                        <p>Email credentials, 2FA codes &amp; Epic login issues</p>
+                    </div>
+                </a>
+
+                <a href="#ticket-form" class="info-box info-link">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <div>
+                        <h4>14-Day Replacement</h4>
+                        <p>Warranty claims &amp; account protection coverage</p>
+                    </div>
+                </a>
+
+                <a href="#ticket-form" class="info-box info-link">
+                    <i class="fa-solid fa-wallet"></i>
+                    <div>
+                        <h4>Seller Payouts &amp; Listing</h4>
+                        <p>Account verification, withdrawal status &amp; fees</p>
+                    </div>
+                </a>
+
                 <div class="info-box">
                     <i class="fa-brands fa-discord"></i>
                     <div>
-                        <h4>Discord Support</h4>
-                        <p>discord.gg/dropzone • Avg. reply 3 min</p>
+                        <h4>Discord Priority Desk</h4>
+                        <p>discord.gg/dropzone • Live staff online 24/7</p>
                     </div>
                 </div>
+            </div>
+        </div>
 
-                <div class="info-box">
+        <div class="card card-delay-1">
+            <div class="section-head">
+                <div>
+                    <h2>Quick Answers (FAQ)</h2>
+                    <p>Most issues are resolved here in under 60 seconds.</p>
+                </div>
+            </div>
+
+            <div class="faq-list">
+                <details class="faq-item" open>
+                    <summary>
+                        <span>Where do I receive my account login &amp; full email access after purchase?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </summary>
+                    <p>Immediately after payment confirmation, your account credentials and linked email access are delivered to your checkout email and appear inside your Order ID dashboard.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>
+                        <span>How does the 14-Day Replacement Warranty work?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </summary>
+                    <p>Every DROPZONE account includes 14 days of full warranty protection. If an access issue occurs within the coverage window, open a ticket with your Order ID and our team issues an instant replacement of equal or higher value.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>
+                        <span>Can I change the account email and password right away?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </summary>
+                    <p>You can immediately update the password and enable 2FA on the provided email inbox. Epic Games email changes follow standard platform cooldown timers shown on each listing card.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>
+                        <span>How long do seller payouts take after an account is sold?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </summary>
+                    <p>Once the buyer confirms delivery or the verification check clears, payouts via Crypto, Card, or PayPal are processed within 1 to 6 hours.</p>
+                </details>
+            </div>
+        </div>
+
+        <div class="card card-delay-2" id="ticket-form">
+            <div class="section-head">
+                <div>
+                    <h2>Submit a Support Ticket</h2>
+                    <p>Include your Order ID for priority handling within minutes.</p>
+                </div>
+                <div class="channel-mini">
                     <i class="fa-solid fa-envelope"></i>
-                    <div>
-                        <h4>Email Desk</h4>
-                        <p>support@dropzone.gg • 24/7 Active</p>
-                    </div>
+                    <span>support@dropzone.gg</span>
                 </div>
             </div>
 
@@ -112,7 +190,7 @@
                 <div class="row">
                     <div class="field">
                         <p>YOUR EMAIL OR DISCORD</p>
-                        <input type="text" placeholder="you@example.com or user#0000">
+                        <input type="text" required placeholder="you@example.com or user#0000">
                     </div>
 
                     <div class="field">
@@ -121,19 +199,39 @@
                     </div>
                 </div>
 
-                <div class="field">
-                    <p>ISSUE TOPIC</p>
-                    <select>
-                        <option value="delivery">Order Delivery / Email Access</option>
-                        <option value="warranty">14-Day Replacement / Warranty</option>
-                        <option value="selling">Selling an Account</option>
-                        <option value="other">Other Question</option>
-                    </select>
+                <div class="row">
+                    <div class="field">
+                        <p>ISSUE TOPIC</p>
+                        <select>
+                            <option value="delivery">Order Delivery / Email Access</option>
+                            <option value="warranty">14-Day Replacement / Warranty</option>
+                            <option value="selling">Selling an Account / Payout</option>
+                            <option value="other">Other Question</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <p>PRIORITY LEVEL</p>
+                        <select>
+                            <option value="normal">Normal — General Inquiry</option>
+                            <option value="high">High — Active Order / Login Issue</option>
+                            <option value="urgent">Urgent — Warranty Claim</option>
+                        </select>
+                    </div>
                 </div>
 
                 <div class="field">
                     <p>MESSAGE</p>
-                    <textarea placeholder="Describe your issue or question clearly..."></textarea>
+                    <textarea required placeholder="Describe your issue or question clearly..."></textarea>
+                </div>
+
+                <div class="field">
+                    <p>ATTACHMENT / SCREENSHOT (OPTIONAL)</p>
+                    <label class="file-drop">
+                        <input type="file" accept="image/*,.pdf">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                        <span>Click to attach screenshot or payment proof (PNG, JPG, PDF)</span>
+                    </label>
                 </div>
 
                 <button type="submit" class="btn">
